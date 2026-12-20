@@ -1,5 +1,7 @@
 # BearML/bareml: a `mini-pytorch` in pure C++/CUDA
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 Deep Learning Framework: Implementing Neural Networks in C++
 
 Bare-metal deep learning, hence the bear.
@@ -635,8 +637,8 @@ Rishabh Agarwal ([@GodRishUniverse](https://github.com/GodRishUniverse))
 
 ## AI Disclosure
 
-Claude code was used for refactoring and understanding concepts and add comments in some places (I highly encourage you to read the code!!!). I wrote most of my code myself and you can check Git history for that. 
+AI was used for refactoring and understanding concepts and add comments in some places (I highly encourage you to read the code!!!). I wrote most of my code myself and you can check Git history for that. 
 
-Unit tests were written by Claude code - if you find a mistake then feel free to make a pull request to rectify.
+Unit tests were written by AI - if you find a mistake then feel free to make a pull request to rectify.
 
 As AI models are advancing, I am going to adopt using the models for searching blogs to read and creating boilerplate stubs for new features.
