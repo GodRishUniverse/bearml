@@ -1,6 +1,8 @@
 #pragma once
 #include <stdint.h>
 #include <stddef.h>
+#include <format>
+#include <string>
 #include "padding_ops.h"
 
 #ifndef OP_CODE
@@ -62,6 +64,10 @@ enum class OP_Code : uint16_t {
     // OP NULL
     NO_OP // No operation
 };
+
+
+std::string to_string(const OpAttributes& attr) ;
+std::string_view pad_mode_name(Padding_Op_Code mode);
 #endif
 
 
